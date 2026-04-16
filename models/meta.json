@@ -1,0 +1,61 @@
+{
+  "best_model": "Logistic Regression",
+  "use_scaled": true,
+  "results": {
+    "Logistic Regression": {
+      "accuracy": 0.7395,
+      "f1": 0.6189,
+      "roc_auc": 0.8396
+    },
+    "Random Forest": {
+      "accuracy": 0.7885,
+      "f1": 0.5471,
+      "roc_auc": 0.8235
+    },
+    "XGBoost": {
+      "accuracy": 0.7615,
+      "f1": 0.5831,
+      "roc_auc": 0.8069
+    },
+    "LightGBM": {
+      "accuracy": 0.7594,
+      "f1": 0.6054,
+      "roc_auc": 0.8274
+    }
+  },
+  "feature_importance": {
+    "tenure": 1.099499,
+    "MonthlyCharges": 0.737196,
+    "Contract": 0.634456,
+    "TotalCharges": 0.425543,
+    "PhoneService": 0.285383,
+    "OnlineSecurity": 0.246406,
+    "TechSupport": 0.220109,
+    "PaperlessBilling": 0.179323,
+    "InternetService": 0.161901,
+    "OnlineBackup": 0.128149
+  },
+  "feature_names": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "target": "Churn",
+  "project": "Customer Churn Prediction"
+}
